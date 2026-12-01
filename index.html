@@ -28,7 +28,7 @@
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://spekt.se/#organization",
+      "@id": "https://spekt.se/#organisation",
       "name": "Spekt AB",
       "url": "https://spekt.se",
       "logo": "https://foretagsdata.spekt.se/delningsbild.png",
@@ -44,7 +44,6 @@
         "https://spekt.se",
         "https://www.spaceview.se",
         "https://outreach.spekt.se",
-        "https://aiboxen.spekt.se",
         "https://foretagsdata.spekt.se"
       ]
     },
@@ -55,7 +54,7 @@
       "name": "Företagsdata",
       "description": "Alla Sveriges företag som en fil du äger: 1 488 329 företag, sökbara offline på din egen dator, Mac och Windows. 5 000 kr en gång — ingen prenumeration.",
       "inLanguage": "sv-SE",
-      "publisher": { "@id": "https://spekt.se/#organization" }
+      "publisher": { "@id": "https://spekt.se/#organisation" }
     },
     {
       "@type": "WebPage",
@@ -89,8 +88,8 @@
         "Obegränsad export till CSV/Excel",
         "Fungerar offline"
       ],
-      "author": { "@id": "https://spekt.se/#organization" },
-      "publisher": { "@id": "https://spekt.se/#organization" },
+      "author": { "@id": "https://spekt.se/#organisation" },
+      "publisher": { "@id": "https://spekt.se/#organisation" },
       "offers": [
         {
           "@type": "Offer",
@@ -106,7 +105,7 @@
             "priceCurrency": "SEK",
             "valueAddedTaxIncluded": false
           },
-          "seller": { "@id": "https://spekt.se/#organization" }
+          "seller": { "@id": "https://spekt.se/#organisation" }
         },
         {
           "@type": "Offer",
@@ -124,7 +123,7 @@
             "billingDuration": 1,
             "unitCode": "ANN"
           },
-          "seller": { "@id": "https://spekt.se/#organization" }
+          "seller": { "@id": "https://spekt.se/#organisation" }
         }
       ]
     },
@@ -673,11 +672,10 @@
       <span><a href="https://spekt.se">Spekt</a> — huvudsajten</span>
       <span><a href="https://www.spaceview.se">Spaceview</a> — lokaler i 3D och konferensförsäljning</span>
       <span><a href="https://outreach.spekt.se">Outreach</a> — vi bokar möten åt B2B-bolag</span>
-      <span><a href="https://aiboxen.spekt.se">AI-boxen</a> — lokal AI-dator, vi är återförsäljare</span>
       <span><a href="https://education.spekt.se">Education</a> — utbildning i AI, webb och försäljning</span>
     </nav>
     <div>© Spekt AB · Löttorp, Öland</div>
-    <div><a href="/villkor.html">Villkor</a> &nbsp;·&nbsp; <a href="/integritet.html">Integritet</a> &nbsp;·&nbsp; <a href="mailto:linus@spekt.se">linus@spekt.se</a></div>
+    <div><a href="/villkor.html">Villkor</a> &nbsp;·&nbsp; <a href="/integritet.html">Integritet</a> &nbsp;·&nbsp; <a href="/integritet.html#kakor" data-samtycke>Cookies</a> &nbsp;·&nbsp; <a href="mailto:linus@spekt.se">linus@spekt.se</a></div>
   </footer>
 </div>
 
@@ -786,5 +784,7 @@
     });
   })();
 </script>
+<script src="/samtycke.js" data-integritet="/integritet.html"></script>
+
 </body>
 </html>
