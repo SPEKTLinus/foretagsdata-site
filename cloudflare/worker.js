@@ -20,6 +20,11 @@ const API = {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    // www.foretagsdata.spekt.se → foretagsdata.spekt.se (samma sökväg)
+    if (url.hostname.startsWith("www.")) {
+      url.hostname = url.hostname.slice(4);
+      return Response.redirect(url.toString(), 301);
+    }
     const fn = API[url.pathname.replace(/\/$/, "")];
     if (fn) return korVercel(fn, request);
     return env.ASSETS.fetch(request);
