@@ -3,8 +3,8 @@
 // igen pekas bara den här filen om, utan att skeppade appar behöver byggas om.
 //
 // Legitimation: installations-ID (iid, från appens licens) eller — för appar
-// före 1.4.0 — kundens uppdateringskod (kod). vad=publik-mac/-win kräver ingen
-// legitimation (appen för alla innehåller bara demodatabasen).
+// före 1.4.0 — kundens uppdateringskod (kod). Ingen publik nedladdning sedan
+// 2026-12-10: appen hämtas bara via köparens personliga länk.
 export default async function handler(req, res) {
   // POST med JSON (appen) eller GET med query (Tauris uppdaterare)
   const kalla = req.method === "GET" ? req.query : req.method === "POST" ? req.body : null;
@@ -13,10 +13,9 @@ export default async function handler(req, res) {
   const iid = String(kalla?.iid ?? "").trim().toLowerCase();
   const vad = String(kalla?.vad ?? "data").trim();
 
-  const publik = vad === "publik-mac" || vad === "publik-win";
   const giltigIid = /^[a-f0-9]{32,64}$/.test(iid);
   const giltigKod = kod.length >= 8 && kod.length <= 64;
-  if (!publik && !giltigIid && !giltigKod) {
+  if (!giltigIid && !giltigKod) {
     return res
       .status(vad === "app" ? 403 : 404)
       .json({ status: "okand", fel: "okänd licens" });

@@ -14,7 +14,7 @@
 - **Företagsdata**: 5 000 kr, engångsköp, ex moms. Hela databasen, appen för Mac och Windows, obegränsad export, fungerar offline för alltid.
 - **Uppdateringar** (frivilligt): 2 000 kr per år. Färsk databas varje månad — konkurser, likvidationer, adressbyten, nyregistrerade företag — och nya appfunktioner. Slutar kunden betala fortsätter appen och den senaste databasen att fungera; bara framtida uppdateringar upphör.
 - **Betalning**: mot faktura med 10 dagars betalvillkor, inga kortuppgifter. Nedladdningslänk på mejl när fakturan är betald.
-- **Gratisprov**: 7 dagar utan kort eller faktura, med ett urval på drygt 47 000 företag och export av upp till 50 företag. Köp sker i samma app.
+- **Inget gratisprov**: Företagsdata köps helt. Appen och databasen levereras via en personlig nedladdningslänk när fakturan är betald.
 - Villkor: https://foretagsdata.spekt.se/villkor.html
 
 ## Vanliga frågor
