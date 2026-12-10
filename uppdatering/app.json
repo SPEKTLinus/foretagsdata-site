@@ -1,7 +1,7 @@
 {
-  "version": "1.4.21",
-  "pub_date": "2026-12-01T10:01:23+00:00",
+  "version": "1.4.22",
+  "pub_date": "2026-12-10T12:53:51+00:00",
   "notes": "Ny version av SPEKT Företagsdata.",
-  "nyckel": "app/uppdateringar/SPEKT-Foretagsdata-1.4.21-universal.app.tar.gz",
-  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMDJweUpyeEVSZGhybXU1Q0cxb3hSU0V3MlhyREEvczVlbStsNXdpa1lHTWVLcWgyT3FSaFpLbmJXcWZSQ0xCMnBDdW04Y1Y3cFppNHVHeFQxeFVpK0xXZTM5bStybGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE5MjIwCWZpbGU6U1BFS1QgRsO2cmV0YWdzZGF0YS5hcHAudGFyLmd6ClVZNW9SUWNmWVEyekY2K28wcm5FYTBjOTBXSE01SG1jM3ZUYnhIVFRLNkxvbllLdG84V2tvV1V6QWZoR2VVTE9hVmFVVHZObnk4bE14bTM5YjBHcEN3PT0K"
+  "nyckel": "app/uppdateringar/SPEKT-Foretagsdata-1.4.22-universal.app.tar.gz",
+  "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMDJweUpyeEVSZHNSdlh4TTF3eE9rSi9JM2xRQ0lzNExyaHlwcFA2VHpvckpUenVNMEJjM3ZMVCtLanUyQkQwZE95VGY4cVJLbS9mdHJSbGNNUlM3M3FPQ1BScE9XdndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA3MTc3CWZpbGU6U1BFS1QgRsO2cmV0YWdzZGF0YS5hcHAudGFyLmd6CnlCRGJSVHFpYnlmVVYyKzBxWThpbVNqcXFDZ0dXaHNCeXNodW9QMzllTmhKTHZWNnpPYzlqMnppMDVNRkZ1RmUrb3V4dFVldHZGSWc0WkNQRzBhQkFnPT0K"
 }
