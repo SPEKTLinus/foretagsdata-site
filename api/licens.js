@@ -5,7 +5,7 @@ export default async function handler(req, res) {
   if (req.method !== "POST") return res.status(405).json({ status: "fel", fel: "endast POST" });
   try {
     const svar = await fetch(
-      "https://yfofpybglztzonompndv.supabase.co/functions/v1/foretagsdata-licens",
+      "https://api.spekt.se/functions/v1/foretagsdata-licens",
       {
         method: "POST",
         headers: { "Content-Type": "application/json" },

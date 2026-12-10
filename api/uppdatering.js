@@ -22,7 +22,7 @@ export default async function handler(req, res) {
   }
   try {
     const svar = await fetch(
-      "https://yfofpybglztzonompndv.supabase.co/functions/v1/foretagsdata-uppdatering",
+      "https://api.spekt.se/functions/v1/foretagsdata-uppdatering",
       {
         method: "POST",
         headers: { "Content-Type": "application/json" },
