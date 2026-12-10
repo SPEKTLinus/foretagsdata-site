@@ -1,0 +1,14 @@
+// Cloudflare Workers (statiska filer + api/). Bygg: inget. Deploy: npx wrangler deploy.
+// Hemligheterna RESEND_API_KEY och HUB_API_KEY sätts i Cloudflare (Settings → Variables and Secrets), aldrig här.
+{
+  "name": "foretagsdata-site",
+  "main": "cloudflare/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "run_worker_first": ["/api/*"]
+  }
+}

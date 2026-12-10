@@ -1,0 +1,14 @@
+api
+cloudflare
+wrangler.jsonc
+README.md
+package.json
+node_modules
+.vercel
+.wrangler
+.DS_Store
+.git
+.gitignore
+.assetsignore
+.github
+CNAME
