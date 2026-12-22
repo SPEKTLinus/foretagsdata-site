@@ -10,5 +10,9 @@
     "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
     "run_worker_first": true
-  }
+  },
+  // Förhandsvisning per gren: för en PR-gren kör Cloudflare `npx wrangler preview`, som kräver blocket även när det är tomt.
+  // Utan det blev kontrollen Workers Builds: foretagsdata-site röd på varje PR. Hemligheterna följer inte med till en
+  // förhandsvisning, så formulären skickar inget därifrån. Bygget från main (`npx wrangler deploy`) läser inte blocket.
+  "previews": {}
 }
