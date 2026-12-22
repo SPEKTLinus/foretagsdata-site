@@ -57,6 +57,7 @@ Beställning via formuläret på https://foretagsdata.spekt.se/#bestall eller me
 - [Spaceview](https://www.spaceview.se): 3D-skanning av lokaler — mötesrum, konferensanläggningar och kontorshotell i 3D, och konferensförsäljning. Sammanfattning: https://www.spaceview.se/llms.txt
 - [Outreach](https://outreach.spekt.se): vi bokar kvalificerade möten åt B2B-bolag. Sammanfattning: https://outreach.spekt.se/llms.txt
 - [Education](https://education.spekt.se): utbildning i AI, webb och försäljning. Sammanfattning: https://education.spekt.se/llms.txt
+- [Säkerhetskoll](https://sakerhet.spekt.se): säkerhetsgranskning av din webbplats, på klarspråk.
 
 ## Optional
 
